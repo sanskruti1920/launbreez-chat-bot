@@ -1,0 +1,115 @@
+{
+  "services": [
+    {
+      "serviceType": "Wash + Iron",
+      "categories": []
+    },
+    {
+      "serviceType": "Iron",
+      "categories": []
+    }
+  ],
+  "categories": [
+    {
+      "categoryName": "Women",
+      "items": [
+        { "itemName": "Sarees" },
+        { "itemName": "Kurti" },
+        { "itemName": "Salwar Suit" },
+        { "itemName": "Ethnic Dress" },
+        { "itemName": "Top" },
+        { "itemName": "Jeans" },
+        { "itemName": "Skirt" },
+        { "itemName": "Jacket" },
+        { "itemName": "Lehenga (Dry Cleaning)" },
+        { "itemName": "Sweaters & Hoodies" }
+      ]
+    },
+    {
+      "categoryName": "Men",
+      "items": [
+        { "itemName": "Shirt" },
+        { "itemName": "T-Shirt" },
+        { "itemName": "Trousers" },
+        { "itemName": "Jeans" },
+        { "itemName": "Suit (2-piece)" },
+        { "itemName": "Suit (3-piece)" },
+        { "itemName": "Blazer" },
+        { "itemName": "Sherwani" },
+        { "itemName": "Kurta" },
+        { "itemName": "Sweater" },
+        { "itemName": "Hoodie" }
+      ]
+    },
+    {
+      "categoryName": "Children",
+      "items": [
+        { "itemName": "Kids Shirt" },
+        { "itemName": "Kids T-Shirt" },
+        { "itemName": "Pants" },
+        { "itemName": "Frock" },
+        { "itemName": "School Uniform" },
+        { "itemName": "Jacket" },
+        { "itemName": "Sweater" },
+        { "itemName": "Kids Ethnic Wear" }
+      ]
+    },
+    {
+      "categoryName": "Home Linen",
+      "items": [
+        { "itemName": "Bedsheet (Single)" },
+        { "itemName": "Bedsheet (Double)" },
+        { "itemName": "Pillow Cover" },
+        { "itemName": "Cushion Cover" },
+        { "itemName": "Blanket (Single)" },
+        { "itemName": "Blanket (Double)" },
+        { "itemName": "Comforter" },
+        { "itemName": "Quilt" },
+        { "itemName": "Curtain" },
+        { "itemName": "Sofa Cover" }
+      ]
+    },
+    {
+      "categoryName": "Bath Linen",
+      "items": [
+        { "itemName": "Bath Towel" },
+        { "itemName": "Hand Towel" },
+        { "itemName": "Face Towel" },
+        { "itemName": "Bath Robe" },
+        { "itemName": "Bath Mat" }
+      ]
+    },
+    {
+      "categoryName": "Shoes",
+      "items": [
+        { "itemName": "Sports Shoes" },
+        { "itemName": "Formal Shoes" },
+        { "itemName": "Leather Shoes" },
+        { "itemName": "Boots" }
+      ]
+    },
+    {
+      "categoryName": "Hotel Laundry",
+      "items": [
+        { "itemName": "Room Linen - Bedsheet (Single)" },
+        { "itemName": "Room Linen - Bedsheet (Double)" },
+        { "itemName": "Room Linen - Pillow Cover" },
+        { "itemName": "Room Linen - Comforter" },
+        { "itemName": "Room Linen - Mattress Protector" },
+        { "itemName": "Room Linen - Blanket" },
+        { "itemName": "Room Linen - Curtain" },
+        { "itemName": "Bath Linen - Bath Towel" },
+        { "itemName": "Bath Linen - Hand Towel" },
+        { "itemName": "Bath Linen - Face Towel" },
+        { "itemName": "Bath Linen - Bath Mat" },
+        { "itemName": "Bath Linen - Bath Robe" },
+        { "itemName": "Staff Uniform - Chef Coat" },
+        { "itemName": "Staff Uniform - Chef Apron" },
+        { "itemName": "Staff Uniform - Housekeeping Uniform" },
+        { "itemName": "Staff Uniform - Reception Uniform" },
+        { "itemName": "Staff Uniform - Security Uniform" },
+        { "itemName": "Staff Uniform - Waiter Uniform" }
+      ]
+    }
+  ]
+}
